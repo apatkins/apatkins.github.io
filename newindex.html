@@ -217,7 +217,7 @@ footer{
     <div class="sidebar" id="sidebar"></div>
 
     <div class="main">
-        <video id="video" controls autoplay playsinline></video>
+        <video id="video" controls autoplay muted playsinline></video>
         <div class="watermark" id="watermark">Channel</div>
         <div class="health" id="health"></div>
         <div class="stats" id="stats">
@@ -244,7 +244,7 @@ const channels = [
     { name:"Great Movies", url:"https://amagi.tv" },
     { name:"MovieSphere UK", url:"https://amagi.tv" },
     { name:"Live NOW from FOX", url:"https://amagi.tv" },
-    { name:"AccuWeather", url:"https://amagi.tv" },
+    { name:"AccuWeather", url:"https://amagi.tv" }
 ];
 
 const sidebar = document.getElementById("sidebar");
@@ -271,7 +271,7 @@ channels.forEach((ch, index) => {
     div.tabIndex = 0;
 
     const img = document.createElement("img");
-    img.src = "https://placeholder.com" + encodeURIComponent(ch.name);
+    img.src = "https://placehold.co" + encodeURIComponent(ch.name);
     div.appendChild(img);
 
     const name = document.createElement("div");
@@ -285,7 +285,6 @@ channels.forEach((ch, index) => {
     };
     sidebar.appendChild(div);
 
-    // Only capture live thumbnails for .m3u8 to avoid opening 12 simultaneous .ts connections
     if (!isTsStream(ch.url)) {
         captureThumbnail(ch.url, img);
     }
@@ -297,7 +296,7 @@ function captureThumbnail(url, img) {
     tempVideo.muted = true;
     tempVideo.crossOrigin = "anonymous";
 
-    if (Hls.isSupported()) {
+    if (typeof Hls !== "undefined" && Hls.isSupported()) {
         const tempHls = new Hls();
         tempHls.loadSource(url);
         tempHls.attachMedia(tempVideo);
@@ -344,13 +343,13 @@ function playChannel(index) {
     currentIndex = index;
     const channel = channels[index];
     watermark.innerText = channel.name;
-    health.style.background = "orange"; // Loading state
+    health.style.background = "orange";
 
     destroyPlayers();
 
-    // 1. Play raw .ts streams with mpegts.js
+    /* 1. Play raw .ts streams with mpegts.js */
     if (isTsStream(channel.url)) {
-        if (mpegts.getFeatureList().mseLivePlayback) {
+        if (typeof mpegts !== "undefined" && mpegts.getFeatureList().mseLivePlayback) {
             mpegtsPlayer = mpegts.createPlayer({
                 type: 'mpegts',
                 isLive: true,
@@ -382,15 +381,11 @@ function playChannel(index) {
             alert("Your browser does not support MSE for .ts playback.");
         }
     } 
-    // 2. Play .m3u8 streams with hls.js
+    /* 2. Play .m3u8 streams with hls.js */
     else {
-        if (Hls.isSupported()) {
-      
-            hls = new Hls({ enableWorker: true, lowLatencyMode: true });
-            hls.loadSource(channel.url);
-            hls.attachMedia(video);
-
-            hls.on(Hls.Events.MANIFEST_PARSED, () => {
+        if (typeof Hls !== "undefined" && Hls.isSupported()) {
+		
+		            hls.on(Hls.Events.MANIFEST_PARSED, () => {
                 video.play().catch(err => console.warn("Autoplay blocked:", err));
                 health.style.background = "green";
             });
@@ -409,7 +404,6 @@ function playChannel(index) {
                 }
             });
         } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
-            // Native Safari fallback
             video.src = channel.url;
             video.addEventListener('loadedmetadata', () => {
                 video.play();
@@ -465,4 +459,4 @@ playChannel(0);
 
 </body>
 </html>
-  
+
