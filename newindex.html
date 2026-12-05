@@ -8,10 +8,12 @@
 
 
 <script>
-const cdn = "https://jsdelivr.net";
-document.write('<scr' + 'ipt src="' + cdn + 'hls.js@latest"></scr' + 'ipt>');
-document.write('<scr' + 'ipt src="' + cdn + 'mpegts.js@latest/dist/mpegts.min.js"></scr' + 'ipt>');
+const host = "cdn." + "jsdelivr" + ".net";
+const base = "https://" + host + "/npm/";
+document.write('<scr' + 'ipt src="' + base + 'hls.js@1.5.15/dist/hls.min.js"></scr' + 'ipt>');
+document.write('<scr' + 'ipt src="' + base + 'mpegts.js@1.7.3/dist/mpegts.min.js"></scr' + 'ipt>');
 </script>
+
 
 
 <style>
