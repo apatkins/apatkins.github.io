@@ -9,37 +9,36 @@ http://fortv.cc:8080/100138404/100138404/120860
 http://fortv.cc:8080/100138404/100138404/120798
 
 #EXTINF:-1 tvg-id="FOXWZTV.us" tvg-name="TN | NASHVILLE | FOX WZTV" tvg-logo="https://ophion.feralhosting.com/epg/logos/USA/FOXWZTV.us.png" group-title="🇺🇸 | Nashville",🇺🇸 TN | NASHVILLE | FOX WZTV
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/10079
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/214437.ts
 
 #EXTINF:-1 tvg-id="NBCWSMV.us" tvg-name="TN | NASHVILLE | NBC WSMV" tvg-logo="https://ophion.feralhosting.com/epg/logos/USA/NBCWSMV.us.png" group-title="🇺🇸 | Nashville",🇺🇸 TN | NASHVILLE | NBC WSMV
-http://fortv.cc:8080/100138404/100138404/324720
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/214135.ts
 
 
 
 #EXTINF:-1 tvg-name="US - AandE Network"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs5BNw0FZ4cC2EkfmlKosx_RwH6Tc0FwuBix6VbkZvfg&s=10" tvg-id="AandENetwork.us" group-title="🇺🇸 | ENTERTAINMENT",A&E (720p)
-http://fortv.cc:8080/100138404/100138404/59056
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71313.ts
 
 
-#EXTINF:-1 tvg-name="US - AccuWeather Now " tvg-logo="https://iptv-epg.org/images/Z9JwYHkV-vwKO9a-3Tvq511MXKo-2GhFTZ7ZxgKkJLYm9i2bfagBHs_2GCRpzDxM_sm-PtDFdTwkiBIGbhUAbMVxuly44t-a2FYQ7THiUpIJ" tvg-id="Accuweather.us"  group-title="🇺🇸 | NEWS",AccuWeather Now (1080p)
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
+
 
 #EXTINF:-1 tvg-name="US - ACE TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3_lGzZ6fpYzavypd3CsQKwY5y_ndEzCnchKLzjGX0zg&s" tvg-id="ACEtv.us" group-title="🇺🇸 | ENTERTAINMENT",Ace TV (480p
 https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8
 
 #EXTINF:-1 tvg-name="US - AMC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS06j_UMfnWqOkWKWa5vzEPqgOb3vesoR7HVdjpeXNl1A&s=10" tvg-id="AMC.us" group-title="🇺🇸 | ENTERTAINMENT",AMC (720p)
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/11652
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71330.ts
 
 #EXTINF:-1 tvg-id="AMCPlus.us" tvg-name="AMC+" tvg-logo="https://i.ibb.co/2FPm4GJ/amc-plus.png" group-title="🇺🇸 | ENTERTAINMENT",AMC+
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129821
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/201073.ts
 
 #EXTINF:-1 tvg-name="US - BBCAmerica" tvg-logo="https://iptv-epg.org/images/1XyIUIoBZ26raHej6EPHBLh3Rg6qbbhtMYh8inbku6U2wLruJhmXPHpo0_UcGloPob6YMQgPg0rsAbxnYXTFjo598lO7wvzENM5Ad-ODQDg" tvg-id="BBCAmerica.us" tvg-country="US" group-title="🇺🇸 | ENTERTAINMENT",BBCAmerica
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129831
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71509.ts
 
 #EXTINF:-1 tvg-name="US - BLOOMBERG" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwxCY12SMW8pGzWr4F9YeAPbQIavVL4G2OrNVCAUBjbw&s=10" tvg-id="Bloomberg.us" group-title="🇺🇸 | ENTERTAINMENT",BLOOMBERG
 http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 
 #EXTINF:-1 tvg-id="BounceTV.us" tvg-name="BOUNCE TV" tvg-logo="https://i.ibb.co/Zx5GRrr/bounce.png" group-title="🇺🇸 | ENTERTAINMENT",BOUNCE TV
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129841
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71380.ts
 
 #EXTINF:-1 tvg-name="US - BounceXL" tvg-logo="https://iptv-epg.org/images/p1PGiImnvlLVsltORKXHKq8C8UiJRJMRZsYi9eIcUBsuGKP-d2GaU2DjRd4BxEfrADdzLoHRcLxMNRJsgJGnvzTl4D1tXdDBYgpWewbY" tvg-id="BounceXL.us" tvg-country="US" group-title="🇺🇸 | ENTERTAINMENT",BounceXL
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8
@@ -48,7 +47,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tabl
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="US: CIRCLE TV HD" group-title="🇺🇸 | ENTERTAINMENT",🇺🇸 CIRCLE TV HD
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129848
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/1460193.ts
 
 
 #EXTINF:-1 tvg-name">US - COMET" tvg-logo="https://iptv-epg.org/images/h-o_mz835WSYpGlDW3meFd06rSLuv8RNfNLj1UftfD0Xgd8EQaS0SQvLP5soxKxlZPtakBYKbvyLAbenkLhdueiCsBGIvRReiI0b" tvg-id="Comet.us" tvg-country="US" group-title="🇺🇸 | ENTERTAINMENT",Comet
@@ -61,25 +60,25 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo
 http://173.225.32.123/Cozi-2358/index.m3u8
 
 #EXTINF:-1 tvg-name="US - FREEFORM" tvg-logo="https://iptv-epg.org/images/qHxUT4l-rd4_nGFZRHP9VLWcgzECkdXVc9QS3DdcUrUfBiGL_WBTEoTj2LDMEFwyhlWF8WC2ad2T6kcfsLEhTAGw10ArJUo9yrDZ7bPb" tvg-id="Freeform.us" tvg-country="US" group-title="🇺🇸 | ENTERTAINMENT",FREEFORM
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/11205
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71480.ts
 
 #EXTINF:-1 tvg-name="US - FX" tvg-logo="https://iptv-epg.org/images/iMyqoV2fEeC38d2a9Vt69OkrFLeOQoiBsaQM_d6pHJ_9UuI8RMhr9n6YRBC3CyOXu6rWTQcBHum7K0FO8Bbj42kojNRXZY1i" tvg-id="FX.us" tvg-country="US" group-title="🇺🇸 | ENTERTAINMENT",FX
 http://fortv.cc:8080/100138404/100138404/46690
 
 #EXTINF:-1 tvg-id="FYIChannel.us" tvg-name="FYI HD" tvg-id="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_LgK6kl4MmbnRgv7Bjwa9dUefsb2f00AIkJw3MkfNfQ&s=10" group-title="🇺🇸 | ENTERTAINMENT",FYI HD
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129881
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71352.ts
 
 #EXTINF:-1 tvg-name="US - Grit Xtra" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/Grit_Xtra.png/revision/latest/scale-to-width-down/1200?cb=20230928015355" tvg-id="GritXtra.us" tvg-country="US" group-title="🇺🇸 | ENTERTAINMENT",Grit Xtra
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HeroesandIcons.us" tvg-name="HEROES AND ICONS" tvg-logo="https://i.imgur.com/LQz1gal.gif" group-title="🇺🇸 | ENTERTAINMENT",HEROES AND ICONS
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129889
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/1241338.ts
 
 #EXTINF:-1 tvg-id="IFC.us" tvg-name="IFC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh-03TpZ5QompR3HIjLQlbB-0A0QH2K27qAqDFd3b6nA&s=10" group-title="🇺🇸 | ENTERTAINMENT",IFC
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129897
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/30438.ts
 
 #EXTINF:-1 tvg-id="INSP.us" tvg-name="INSP" tvg-logo="https://iptvboss.xyz/logos/USA/INSP.us.png" group-title="🇺🇸 | ENTERTAINMENT",INSP
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/130121
+http://bouiti.com:80/live/2FC5A3F/2BLHMGC/201074.ts
 
 #EXTINF:-1 tvg-name="US - ION TV" tvg-id="IonTV.us" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYt2hhnvig23mZsfT4U01_QpOSCCt-zWVLrrj7A_-Cxw&s" group-title="🇺🇸 | ENTERTAINMENT",ION (1080p)
 https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
@@ -88,23 +87,19 @@ https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
 https://amg01438-ewscrippscompan-ionplus-tablo-8lmg6.amagi.tv/playlist/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IonMystery.us" tvg-name="ION MYSTERY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0OX-FsQYAtt4wPOsPx2Z4NRCBRcpgEWTc1nW91nBPtA&s=10" group-title="🇺🇸 | ENTERTAINMENT",ION MYSTERY
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129901
+http://bouiti.com:80/live/2FC5A3F/2BLHMGC/639549.ts
 
 #EXTINF:-1 tvg-id="InvestigationDiscovery.us" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="https://i.ibb.co/MhZ367m/investigation-discovery.png" group-title="🇺🇸 | ENTERTAINMENT",INVESTIGATION DISCOVERY
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129899
-
-
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71434.ts
 
 #EXTINF:-1 tvg-name="US - Lifetime" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQzwhAEPymcWmjlOitCjqAdZcs36Pdwn6bImBA5cOr9A&s=10" tvg-id="Lifetime.us" group-title="🇺🇸 | ENTERTAINMENT",Lifetime
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129909
-
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/796320.ts
 
 #EXTINF:-1 tvg-id="Oxygen.us" tvg-name="OXYGEN HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuyJ3pnreM1hvQppIAmqwUEksMJr580TzKxW4HmJT8Pw&s=10" group-title="🇺🇸 | ENTERTAINMENT",OXYGEN 
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129937
-
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71303.ts
 
 #EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-name="PARAMOUNT NETWORK" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhqfatqU8AzBo_xbYFX1mZAQPXQr6113lw7U8yvA2vBQ&s=10" group-title="🇺🇸 | ENTERTAINMENT",PARAMOUNT NETWORK
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129938
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71339.ts
 
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="ReelzChannel.us" tvg-name="US - Reelz Channel" tvg-logo="https://logo.m3uassets.com/reelz.png" group-title="🇺🇸 | ENTERTAINMENT",Reelz Channel
 http://19smart3enig.xyz:/live/4b4066485e76/5dca4e485b/2161857.ts
@@ -112,25 +107,28 @@ http://19smart3enig.xyz:/live/4b4066485e76/5dca4e485b/2161857.ts
 #EXTINF:-1 tvg-id="Syfy.us" tvg-name="US: SYFY HD" group-title="🇺🇸 | ENTERTAINMENT",🇺🇸 SYFY HD
 http://fortv.cc:8080/100138404/100138404/46685
 
-
 #EXTINF:-1 tvg-id="truTV.us" tvg-name="TRU TV" tvg-logo="https://i.ibb.co/87xZpqT/trutv.png"   group-title="🇺🇸 | ENTERTAINMENT",TRU TV
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129969
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71341.ts
 
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrSIyCwah77dOdnGKgZIm0dV1XJPuFakeAKPGm20l2TQ&s" group-title="🇺🇸 | ENTERTAINMENT",TNT HD
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129966
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71324.ts
 
 #EXTINF:-1 tvg-id="TVLand.us" tvg-name="US: TV LAND HD" group-title="🇺🇸 | ENTERTAINMENT",🇺🇸 TV LAND HD
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129970
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71342.ts
 
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-name="US | USA Network" tvg-logo="https://image.roku.com/developer_channels/prod/c616cdbf10205c0c2413689e05e7200dfe98c6c269569d958255a6e5acef1505.png" group-title="🇺🇸 | ENTERTAINMENT",USA Network 
 http://fortv.cc:8080/100138404/100138404/10252
 
 
+
+#EXTINF:-1 tvg-name="US - AccuWeather Now " tvg-logo="https://iptv-epg.org/images/Z9JwYHkV-vwKO9a-3Tvq511MXKo-2GhFTZ7ZxgKkJLYm9i2bfagBHs_2GCRpzDxM_sm-PtDFdTwkiBIGbhUAbMVxuly44t-a2FYQ7THiUpIJ" tvg-id="Accuweather.us"  group-title="🇺🇸 | NEWS",AccuWeather Now (1080p)
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
+
 #EXTINF:-1 tvg-name="US - FOX NEWS" tvg-logo="https://tonyatkins.github.io/tvsite/images/foxnews.png" tvg-id="FoxNewsChannel.us" tvg-country="US" group-title="🇺🇸 | NEWS"",FOX NEWS
 http://fortv.cc:8080/100138404/100138404/135794
 
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FoxBusiness.us" tvg-name="USA Fox Business" tvg-logo="https://logo.m3uassets.com/foxbusiness.png" tvg-country="US" group-title="🇺🇸 | NEWS",Fox Business
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/8258
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71494.ts
 
 #EXTINF:-1 tvg-name="US - Live NOW from FOX" tvg-logo="https://iptv-epg.org/images/sRQJCdIRzD2OMja6Ej4GdV3KPDCyHuq45hi7jz6PlbgZBlEYpO55xFtHgi4ls84Id-ry_W2Z6iZeOTdxwPwWOBGldmJtJ7-VBEU4MJmXne8wYk6S" tvg-id="LiveNOWfromFOX.us" tvg-country="US" group-title="🇺🇸 | NEWS",Live NOW from FOX
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
@@ -143,38 +141,37 @@ https://247wlive.foxweather.com/stream/index.m3u8
 
 
 #EXTINF:-1 tvg-name="US - ESPN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlFLfZpA8zE0q0gwilGYHS8YWrmym-xWjD9bVv8uLhdw&s=10" tvg-id="ESPN.us" tvg-country="US" group-title="🇺🇸 | SPORTS",USA | ESPN
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/130093
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/1015944.ts
 
 #EXTINF:-1 tvg-name="US - ESPN2" tvg-logo="https://iptv-epg.org/images/TyZszL7kyaVsow-6abEAKYsBNGv7aCysqDDRNoxb4ck4RC61SWZ_SL_4KKmCjPPFiqkgUGHOtlS2ViPRerwwUYRt7JwNAPro6lmS" tvg-id="ESPN2.us" tvg-country="US" group-title="🇺🇸 | SPORTS",USA | ESPN2
 http://31.43.191.125:8080/VIP01760172442516095/86c8438fb67d/155108
 
 #EXTINF:-1 tvg-name="US - ESPNU" tvg-logo="https://iptv-epg.org/images/QgUnBzgE7ij9I9iIHPxmj_2FWMnzKvznT7V63rjo8HcfMtZh_V_ftK9Rj7gti-W9vdRKh_ywJBZVn1qIhGoEOYLFQcvIPio8oMEW" tvg-id="ESPNU.us" tvg-country="US" group-title="🇺🇸 | SPORTS",USA | ESPNU
-http://lordstreams.live:80/live/twi/twi/605009.ts
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71951.ts
 
 #EXTINF:-1 tvg-name="US - Fox Sports 1" tvg-logo="https://iptv-epg.org/images/iPlXnwv4FOXJaad8rhYgHJkjcjIEJj-iNKcza5TbsKmx4Dt-SGK6ZUMYBY_TwjkBXsPnjcGFL3mCH3gxBwEuhy_kAdPUKN4cEe6FWwYXIVU" tvg-id="FoxSports1.us" tvg-country="US" group-title="🇺🇸 | SPORTS",USA | Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 
 
 
-#EXTINF:-1 tvg-name="US - FloRacing" tvg-logo="https://iptv-epg.org/images/VocYFrVKO0WvoOv0I5WGu62kx3ariGATgI5UW2ITo1IzD134UhcNgHp64STZFtt_2zgBXiaMO04u4ID0nbFUo9TJi3FruCwqropaiD6b0g" tvg-id="FloRacing.us" tvg-country="US" group-title="🇺🇸 | SPORTS",USA | FloRacing
-https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+
 
 
 
 #EXTINF:-1 tvg-id="TSN1.ca" tvg-country="CA" tvg-name="CA - TSN 1"   tvg-logo="https://iptvboss.xyz/logos/Canada/TSN1.ca.png" group-title="🇨🇦 CANADA | SPORTS",TSN 1
-http://202.71.8.170:8080/live/Mary1234/Mary1234/3996.ts
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/30357.ts
 
 #EXTINF:-1 tvg-id="TSN2.ca" tvg-country="CA" tvg-name="CA - TSN 2"  tvg-logo="https://iptvboss.xyz/logos/Canada/TSN2.ca.png" group-title="🇨🇦 CANADA | SPORTS",TSN 2
-http://202.71.8.170:8080/live/Mary1234/Mary1234/3995.ts
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/42916.ts
 
 #EXTINF:-1 tvg-id="TSN3.ca" tvg-country="CA" tvg-name="CA - TSN 3"  tvg-logo="https://iptvboss.xyz/logos/Canada/TSN3.ca.png" group-title="🇨🇦 CANADA | SPORTS",TSN 3
-http://202.71.8.170:8080/live/Mary1234/Mary1234/3994.ts
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/42915.ts
 
 #EXTINF:-1 tvg-id="TSN4.ca" tvg-country="CA" tvg-name="CA - TSN 4"  tvg-logo="https://iptvboss.xyz/logos/Canada/TSN4.ca.png" group-title="🇨🇦 CANADA | SPORTS",TSN 4
-http://202.71.8.170:8080/live/Mary1234/Mary1234/3993.ts
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/42914.ts
 
 #EXTINF:-1 tvg-id="TSN5.ca" tvg-country="CA" tvg-name="CA - TSN 5"  tvg-logo="https://iptvboss.xyz/logos/Canada/TSN5.ca.png" group-title="🇨🇦 CANADA | SPORTS",TSN 5
-http://202.71.8.170:8080/live/Mary1234/Mary1234/3992.ts
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/78718.ts
 
 
 
@@ -183,131 +180,54 @@ http://202.71.8.170:8080/live/Mary1234/Mary1234/3992.ts
 
 
 #EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="USA | NFL NETWORK" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgWNAGaNmAyKW7DMAIg7k55H21ZuqtyYslzX_w5KpiCg&s=10" group-title="🇺🇸 | SPORTS",USA | NFL NETWORK
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/167981
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/796240.ts
 
 #EXTINF:-1 tvg-id="SECNetwork.us" tvg-name="USA | ESPN SEC NETWORK" tvg-logo="https://i.ibb.co/gd5JrvM/espn-sec-network.png" group-title="🇺🇸 | SPORTS",USA | SEC NETWORK
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/136158
-
-#EXTINF:-1 tvg-id="SportsnetEast.ca" tvg-country="CA" tvg-name="CA | SPORTSNET (EAST)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHkv0AvFnTnDK945WhhYBqVGXOB9WNDNvpQ5EBDCWDw&s" group-title="🇨🇦 CANADA | SPORTS",CA | SPORTSNET (EAST)
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/142480
-
-#EXTINF:-1 tvg-id="SportsnetWest.ca" tvg-country="CA" tvg-country="CA" tvg-name="CA | SPORTSNET (WEST)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz39rgmwxBUbuT-se3oEqZvUzjzqc_h15KcsZZ5hx5tg&s=10" group-title="🇨🇦 CANADA | SPORTS",CA | SPORTSNET (WEST)
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/142481
-
-#EXTINF:-1 tvg-id="NBCSportsChicagoPlus.us" tvg-name="NBCSN CHICAGO PLUS" tvg-logo="http://apkip.tv/logos/USA/NBCSportsChicagoPlus.us.png" group-title="🇺🇸 | SPORTS",NBCSN CHICAGO PLUS
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/136476
-
-#EXTINF:-1 tvg-id="NBCSportsWashington.us" tvg-name="NBCSN WASHINGTON" tvg-logo="https://i.ibb.co/QDSRVV1/nbcsn-washington.png" group-title="🇺🇸 | SPORTS",USA | NBCSN WASHINGTON
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/136479
-
-#EXTINF:-1 tvg-id="NBCSportsPhiladelphiaPlus.us" tvg-name="NBCSN PHILADELPHIA PLUS" tvg-logo="https://i.ibb.co/C2Msvhv/nbcsn-philadelphia.png" group-title="🇺🇸 | SPORTS",USA | NBCSN PHILADELPHIA PLUS
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/136478
+http://ottcdn.site:80/live/XT0J1WX/7FK4B51/71921.ts
 
 
 
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="##### US | NFL Teams #####" group-title="🇺🇸 | NFL Teams",##### NFL Teams #####
 
 
 
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWTTG.us" tvg-name="NFL Teams: FOX Commanders (WTTG) Washington DC" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/Washingtonfootballteam.png" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Commanders (WTTG) Washington DC
-http://123xc.eu.cc:80/live/633f76111a79/662e8e8006/2163042.ts
 
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXKSAZ.us" tvg-name="NFL Teams: FOX Cardinals (KSAZ) Phoenix AZ" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/arizonacardinals.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Cardinals (KSAZ) Phoenix AZ
-http://lordstreams.live:80/live/twi/twi/429493.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWAGA.us" tvg-name="NFL Teams: FOX Falcons (WAGA) Atlanta GA" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/atlantafalcons.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Falcons (WAGA) Atlanta GA
-http://lordstreams.live:80/live/twi/twi/429405.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWBFF.us" tvg-name="NFL Teams: FOX Commanders (WBFF) Baltimore MD" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/Washingtonfootballteam.png" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Commanders (WBFF) Baltimore MD
-http://lordstreams.live:80/live/twi/twi/429503.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWJZ.us" tvg-name="MD | BALTIMORE | CBS WJZ" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/baltimoreravens.jpg" group-title="🇺🇸 | NFL Teams",MD | BALTIMORE | CBS WJZ
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/9907
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWIVB.us" tvg-name="NY | Buffalo | CBS (WIVB)" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/buffalobills.jpg" group-title="🇺🇸 | NFL Teams",NY | Buffalo | CBS (WIVB)
-http://fortv.cc:8080/100138404/100138404/324621
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWBTV.us" tvg-name="NFL Teams: CBS Panthers (WBTV) Charlotte NC" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/carolinapanthers.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Panthers (WBTV) Charlotte NC
-http://rome66.xyz:80/live/DUDYKD61RG21W4X/F2RwYkpcF7/79577.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWFLD.us" tvg-name="NFL Teams: FOX Bears (WFLD) Chicago IL" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/chicagobears.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Bears (WFLD) Chicago IL
-http://lordstreams.live:80/live/twi/twi/429437.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWKRC.us" tvg-name="NFL Teams: CBS Bengals (WKRC) CINCINNATI HD" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/cincinnatibengals.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Bengals (WKRC) Cincinnati OH
-http://lordstreams.live:80/live/twi/twi/430091.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXKTVU.us" tvg-name="US - FOX (KTVU) San Francisco Oakland CAL" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/sanfrancisco49ers.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX 49ers (KTVU) San Francisco CA
-http://lordstreams.live:80/live/twi/twi/429335.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWITI.us" tvg-name="NFL Teams: FOX Packers (WITI) Milwaukee WI" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/greenbaypackers.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Packers (WITI) Milwaukee WI
-http://lordstreams.live:80/live/twi/twi/429386.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWCBS.us" tvg-name="US - CBS WCBS NYC NY" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/nyjets.jpg" tvg-id="CBSWCBS.us" tvg-country="US" group-title="🇺🇸 | NFL Teams",NFL Teams:,NY | JETS | CBS WCBS  
-http://lordstreams.live:80/live/twi/twi/429909.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWest_KTTV.us" tvg-name="NFL Teams: FOX L.A (KTTV) L.A CAL" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo9Hix2kwLchH2gfgC785gd9Zpi37K2lEPRRwfLyWB0Q&s=10" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX LA RAMS (KTTV) 
-http://lordstreams.live:80/live/twi/twi/429489.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWBZ.us" tvg-name="NFL Teams: CBS Patriots (WBZ) Boston MA" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/newenglandpatriots.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Patriots (WBZ) Boston MA
-http://lordstreams.live:80/live/twi/twi/430312.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXKDFW.us" tvg-name="NFL Teams: FOX Cowboys (KDFW) Dallas TX" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/dallascowboys.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Cowboys (KDFW) Dallas TX
-http://lordstreams.live:80/live/twi/twi/429427.ts
-
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWJBK.us" tvg-name="NFL Teams: FOX Lions (WJBK) Detroit MI" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/detroitlions.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Lions (WJBK) Detroit MI
-http://lordstreams.live:80/live/twi/twi/429465.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWTTV.us" tvg-name="NFL Teams: CBS Colts (WTTV) Indianapolis IN" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/indianapoliscolts.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Colts (WTTV) Indianapolis IN
-http://lordstreams.live:80/live/twi/twi/430002.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSKHOU.us" tvg-name="NFL Teams: CBS Texans (KHOU) San Antonio TX" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/houstontexans.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Texans (KHOU) San Antonio TX
-http://lordstreams.live:80/live/twi/twi/429989.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXKVVU.us" tvg-name="NFL Teams: FOX Raiders (KVVU) Las Vegas NV" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/oaklandraiders.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Raiders (KVVU) Las Vegas NV
-http://lordstreams.live:80/live/twi/twi/429952.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWTSP.us" tvg-name="NFL Teams: CBS Buccaneers (WTSP) St. Petersburg FL" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/tampabaybuccaneers.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Buccaneers (WTSP) St. Petersburg FL
-http://lordstreams.live:80/live/twi/twi/430111.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWTXF.us" tvg-name="NFL Teams: FOX Eagles (WTXF) Philadelphia PA" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/philadelphiaeagles.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Eagles (WTXF) Philadelphia PA
-http://lordstreams.live:80/live/twi/twi/429441.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWJAX.us" tvg-name="NFL Teams: CBS Jaguars (WJAX) Jacksonville FL" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/jacksonvillejaguars.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Jaguars (WJAX) Jacksonville FL
-http://lordstreams.live:80/live/twi/twi/429992.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWTVF.us" tvg-name="NFL Teams: CBS Titans (WTVF) Nashville TN" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/tennesseetitans.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Titans (WTVF) Nashville TN
-http://lordstreams.live:80/live/twi/twi/429978.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSKCTV.us" tvg-name="NFL Teams: CBS Chiefs (KCTV) Kansas City MO" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/kansascitychiefs.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Chiefs (KCTV) Kansas City MO
-http://lordstreams.live:80/live/twi/twi/429990.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWOIO.us" tvg-name="NFL Teams: CBS Browns (WOIO) Cleveland OH USA" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/clevelandbrowns.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Browns (WOIO) Cleveland OH USA
-http://lordstreams.live:80/live/twi/twi/430311.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWJAX.us" tvg-name="NFL Teams: CBS Jaguars (WJAX) Jacksonville FL" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/jacksonvillejaguars.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Jaguars (WJAX) Jacksonville FL
-http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/9876
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXWVUE.us" tvg-name="NFL Teams: FOX Saints (WVUE) New Orleans" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/neworleanssaints.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Saints (WVUE) New Orleans
-http://lordstreams.live:80/live/twi/twi/429372.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="FOXKCPQ.us" tvg-name="NFL Teams: FOX Seahawks (KCPQ) Seattle WA" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/seattleseahawks.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: FOX Seahawks (KCPQ) Seattle WA
-http://lordstreams.live:80/live/twi/twi/429368.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSKCNC.us" tvg-name="NFL Teams: CBS Broncos (KCNC) Denver CO" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/denverbroncos.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Broncos (KCNC) Denver CO
-http://lordstreams.live:80/live/twi/twi/430012.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWANE.us" tvg-name="NFL Teams: CBS Colts (WANE) Fort Wayne IN" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/indianapoliscolts.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Colts (WANE) Fort Wayne IN
-http://lordstreams.live:80/live/twi/twi/430072.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWFOR.us" tvg-name="NFL Teams: CBS Dolphins (WFOR) Miami FL" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/miamidolphins.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Dolphins (WFOR) Miami FL
-http://lordstreams.live:80/live/twi/twi/654914.ts
-
-#EXTINF:-1 xui-id="{XUI_ID}" tvg-id="CBSWTVF.us" tvg-name="NFL Teams: CBS Titans (WTVF) Nashville TN" tvg-logo="http://apk.eternaltv.net/icons/nfl%20logos/tennesseetitans.jpg" group-title="🇺🇸 | NFL Teams",NFL Teams: CBS Titans (WTVF) Nashville TN
-http://lordstreams.live:80/live/twi/twi/429978.ts
+#EXTINF:-1 tvg-id="" tvg-name="##### NFL TEAMS #####" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 ##### NFL TEAMS #####
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79448.ts
+#EXTINF:-1 tvg-id="NFL.GAME.01" tvg-name="US - NFL GAME 01 : TNF - KANSAS CITY CHIEFS @ LOS ANGELES RAMS DEC 3 – 8:15 PM ET / 1:15 AM UK (DEC 4)" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 01 : TNF - KANSAS CITY CHIEFS @ LOS ANGELES RAMS DEC 3 – 8:15 PM ET / 1:15 AM UK (DEC 4)
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79450.ts
+#EXTINF:-1 tvg-id="NFL.GAME.02" tvg-name="US - NFL GAME 02 : DETROIT LIONS @ ATLANTA FALCONS DEC 6 – 1:00 PM ET / 6:00 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 02 : DETROIT LIONS @ ATLANTA FALCONS DEC 6 – 1:00 PM ET / 6:00 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79451.ts
+#EXTINF:-1 tvg-id="NFL.GAME.03" tvg-name="US - NFL GAME 03 : JACKSONVILLE JAGUARS @ CHICAGO BEARS DEC 6 – 1:00 PM ET / 6:00 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 03 : JACKSONVILLE JAGUARS @ CHICAGO BEARS DEC 6 – 1:00 PM ET / 6:00 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79452.ts
+#EXTINF:-1 tvg-id="NFL.GAME.04" tvg-name="US - NFL GAME 04 : CINCINNATI BENGALS @ CLEVELAND BROWNS DEC 6 – 1:00 PM ET / 6:00 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 04 : CINCINNATI BENGALS @ CLEVELAND BROWNS DEC 6 – 1:00 PM ET / 6:00 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79453.ts
+#EXTINF:-1 tvg-id="NFL.GAME.05" tvg-name="US - NFL GAME 05 : WASHINGTON COMMANDERS @ TENNESSEE TITANS DEC 6 – 1:00 PM ET / 6:00 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 05 : WASHINGTON COMMANDERS @ TENNESSEE TITANS DEC 6 – 1:00 PM ET / 6:00 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79454.ts
+#EXTINF:-1 tvg-id="NFL.GAME.06" tvg-name="US - NFL GAME 06 : GREEN BAY PACKERS @ NEW ORLEANS SAINTS DEC 6 – 1:00 PM ET / 6:00 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 06 : GREEN BAY PACKERS @ NEW ORLEANS SAINTS DEC 6 – 1:00 PM ET / 6:00 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79455.ts
+#EXTINF:-1 tvg-id="NFL.GAME.07" tvg-name="US - NFL GAME 07 : SAN FRANCISCO 49ERS @ NEW YORK GIANTS DEC 6 – 1:00 PM ET / 6:00 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 07 : SAN FRANCISCO 49ERS @ NEW YORK GIANTS DEC 6 – 1:00 PM ET / 6:00 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79456.ts
+#EXTINF:-1 tvg-id="NFL.GAME.08" tvg-name="US - NFL GAME 08 : LOS ANGELES CHARGERS @ TAMPA BAY BUCCANEERS DEC 6 – 1:00 PM ET / 6:00 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 08 : LOS ANGELES CHARGERS @ TAMPA BAY BUCCANEERS DEC 6 – 1:00 PM ET / 6:00 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79457.ts
+#EXTINF:-1 tvg-id="NFL.GAME.09" tvg-name="US - NFL GAME 09 : MIAMI DOLPHINS @ DENVER BRONCOS DEC 6 – 4:05 PM ET / 9:05 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 09 : MIAMI DOLPHINS @ DENVER BRONCOS DEC 6 – 4:05 PM ET / 9:05 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79458.ts
+#EXTINF:-1 tvg-id="NFL.GAME.10" tvg-name="US - NFL GAME 10 : PHILADELPHIA EAGLES @ ARIZONA CARDINALS DEC 6 – 4:05 PM ET / 9:05 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 10 : PHILADELPHIA EAGLES @ ARIZONA CARDINALS DEC 6 – 4:05 PM ET / 9:05 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79459.ts
+#EXTINF:-1 tvg-id="NFL.GAME.11" tvg-name="US - NFL GAME 11 : CAROLINA PANTHERS @ MINNESOTA VIKINGS DEC 6 – 4:25 PM ET / 9:25 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 11 : CAROLINA PANTHERS @ MINNESOTA VIKINGS DEC 6 – 4:25 PM ET / 9:25 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79460.ts
+#EXTINF:-1 tvg-id="NFL.GAME.12" tvg-name="US - NFL GAME 12 : BUFFALO BILLS @ NEW ENGLAND PATRIOTS DEC 6 – 4:25 PM ET / 9:25 PM UK" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 12 : BUFFALO BILLS @ NEW ENGLAND PATRIOTS DEC 6 – 4:25 PM ET / 9:25 PM UK
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79461.ts
+#EXTINF:-1 tvg-id="NFL.GAME.13" tvg-name="US - NFL GAME 13 : SNF - HOUSTON TEXANS @ PITTSBURGH STEELERS DEC 6 – 8:20 PM ET / 1:20 AM UK (DEC 7)" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 13 : SNF - HOUSTON TEXANS @ PITTSBURGH STEELERS DEC 6 – 8:20 PM ET / 1:20 AM UK (DEC 7)
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79462.ts
+#EXTINF:-1 tvg-id="NFL.GAME.14" tvg-name="US - NFL GAME 14 : MNF - DALLAS COWBOYS @ SEATTLE SEAHAWKS DEC 7 – 8:15 PM ET / 1:15 AM UK (DEC 8)" group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 14 : MNF - DALLAS COWBOYS @ SEATTLE SEAHAWKS DEC 7 – 8:15 PM ET / 1:15 AM UK (DEC 8)
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79463.ts
+#EXTINF:-1 tvg-id="NFL.GAME.15" tvg-name="US - NFL GAME 15 : " group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 15 :
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79464.ts
+#EXTINF:-1 tvg-id="NFL.GAME.16" tvg-name="US - NFL GAME 16 : " group-title="🇺🇸 US - AM | USA | NFL",🇺🇸 NFL GAME 16 :
+http://1newyork.net:80/live/Mamaismael/35732F4D0D3AA77/79465.ts
 
 
 #EXTINF:-1 tvg-id="" tvg-name="##### US | NCAAF #####" group-title="🇺🇸 | NCAAF",##### NCAAF #####
@@ -360,16 +280,6 @@ http://mybfgent.xyz:80/live/Sandra123/Sandra123/759720.ts
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="PRIME: THE CONNERS ᴿᴬᵂ" group-title="🇺🇸 US - PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",🇺🇸 PRIME: THE CONNERS ᴿᴬᵂ
-http://123xc.eu.cc:80/live/Planetboy2145/owvaiez8vu/1536399.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="PRIME: STORAGE WARS ᴿᴬᵂ" group-title="🇺🇸 US - PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",🇺🇸 PRIME: STORAGE WARS ᴿᴬᵂ
-http://123xc.eu.cc:80/live/f5dbba5fc4ea/80300e8945/1536434.ts
-
-#EXTINF:-1 tvg-id="DisneyChannel.us" tvg-name="US: DISNEY CHANNEL HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmRIGYIAqrox5rPZkvXMoB1VbBZ6a5BE-3ryFoLZc_bpBEbEO_ycdBUq0&s" group-title="🇺🇸 US - KIDS ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",🇺🇸 DISNEY CHANNEL HD
-http://123xc.eu.cc:80/live/f5dbba5fc4ea/80300e8945/7258.ts
-
-
 #EXTINF:-1 tvg-id="" tvg-name="##### US | MGM+ #####" group-title="🇺🇸 | MGM+",##### MGM+ #####
 
 #EXTINF:-1 tvg-id="MGM+.us" tvg-name="MGM+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/MGM%2B_logo.svg/1200px-MGM%2B_logo.svg.png" group-title="🇺🇸 | PREMIUM",MGM+
@@ -383,8 +293,6 @@ http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129988
 
 #EXTINF:-1 tvg-id="MGM+DriveIn.us" tvg-name="MGM+ Drive-In" tvg-logo="https://ophion.feralhosting.com/epg/logos/USA/MGM+DriveIn.us.png" group-title="🇺🇸 | PREMIUM",MGM+ Drive-In
 http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/130059
-
-
 
 #EXTINF:-1 tvg-id="" tvg-name="##### US | HBO #####" group-title="🇺🇸 | HBO",##### HBO #####
 
@@ -414,18 +322,6 @@ http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129995
 
 #EXTINF:-1 tvg-id="HBOMoviesPacific.us" tvg-name="HBO ZONE WEST" tvg-logo="https://logodix.com/logo/1111204.png" group-title="🇺🇸 | PREMIUM",HBO ZONE WEST
 http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/130035
-
-
-
-
-
-
-
-
-
-
-
-
 
 #EXTINF:-1 tvg-id="CineMAX.us" tvg-name="CINEMAX EAST" tvg-logo="https://logodix.com/logo/2138438.png" group-title="🇺🇸 | PREMIUM",CINEMAX EAST
 http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/129982
@@ -556,7 +452,7 @@ http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/130008
 #EXTINF:-1 tvg-id="StarzPacific.us" tvg-name="STARZ WEST" tvg-logo="https://ophion.feralhosting.com/epg/logos/USA/StarzPacific.us.png" group-title="🇺🇸 | PREMIUM",STARZ WEST
 http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/130005
 
-#EXTINF:-1 tvg-id="TMC.us" tvg-name="US: THE MOVIE CHANNEL HD" group-title="🇺🇸 | ENTERTAINMENT",🇺🇸 THE MOVIE CHANNEL HD
+#EXTINF:-1 tvg-id="TMC.us" tvg-name="US: THE MOVIE CHANNEL HD" group-title="🇺🇸 | PREMIUM",🇺🇸 THE MOVIE CHANNEL HD
 http://hardcoremedia.xyz:80/s6YG6aZbq/k3BSENMMDY/130064
 
 
