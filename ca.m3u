@@ -1,0 +1,293 @@
+#EXTM3U x-tvg-url="http://202.71.8.170:8080/xmltv.php?username=andreawillis&password=0574218963"
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="amc.ca" tvg-name="CA AMC" group-title="🇨🇦 CA - Movies",🇨🇦 CA AMC
+http://202.71.8.170:8080/live/andreawillis/0574218963/3876.ts
+#EXTINF:-1 tvg-id="crave1.ca" tvg-name="CA Crave 1" group-title="🇨🇦 CA - Movies",🇨🇦 CA Crave 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/3817.ts
+#EXTINF:-1 tvg-id="crave2.ca" tvg-name="CA Crave 2" group-title="🇨🇦 CA - Movies",🇨🇦 CA Crave 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/3816.ts
+#EXTINF:-1 tvg-id="crave3.ca" tvg-name="CA Crave 3" group-title="🇨🇦 CA - Movies",🇨🇦 CA Crave 3
+http://202.71.8.170:8080/live/andreawillis/0574218963/3815.ts
+#EXTINF:-1 tvg-id="crave4.ca" tvg-name="CA Crave 4" group-title="🇨🇦 CA - Movies",🇨🇦 CA Crave 4
+http://202.71.8.170:8080/live/andreawillis/0574218963/3814.ts
+#EXTINF:-1 tvg-id="hbo.ca" tvg-name="CA HBO" group-title="🇨🇦 CA - Movies",🇨🇦 CA HBO
+http://202.71.8.170:8080/live/andreawillis/0574218963/3732.ts
+#EXTINF:-1 tvg-id="hbo.ca" tvg-name="CA HBO 1" group-title="🇨🇦 CA - Movies",🇨🇦 CA HBO 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/3730.ts
+#EXTINF:-1 tvg-id="hbo2.ca" tvg-name="CA HBO 2" group-title="🇨🇦 CA - Movies",🇨🇦 CA HBO 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/3731.ts
+
+
+
+
+#EXTINF:-1 tvg-id="starz1.ca" tvg-name="CA Starz 1" group-title="🇨🇦 CA - Movies",🇨🇦 CA Starz 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/3648.ts
+#EXTINF:-1 tvg-id="starz2.ca" tvg-name="CA Starz 2" group-title="🇨🇦 CA - Movies",🇨🇦 CA Starz 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/3647.ts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="48 Hours" group-title="🇨🇦 CA - SAMSUNG TV+",🇨🇦 48 Hours
+http://202.71.8.170:8080/live/andreawillis/0574218963/829454.ts
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="tsn1.ca" tvg-name="CA TSN 1" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/3996.ts
+#EXTINF:-1 tvg-id="tsn2.ca" tvg-name="CA TSN 2" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/3995.ts
+#EXTINF:-1 tvg-id="tsn3.ca" tvg-name="CA TSN 3" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN 3
+http://202.71.8.170:8080/live/andreawillis/0574218963/3994.ts
+#EXTINF:-1 tvg-id="tsn4.ca" tvg-name="CA TSN 4" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN 4
+http://202.71.8.170:8080/live/andreawillis/0574218963/3993.ts
+#EXTINF:-1 tvg-id="tsn4blackout.ca" tvg-name="CA TSN 4 Blackout" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN 4 Blackout
+http://202.71.8.170:8080/live/andreawillis/0574218963/3991.ts
+#EXTINF:-1 tvg-id="tsn1.ca" tvg-name="CA TSN 4K" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN 4K
+http://202.71.8.170:8080/live/andreawillis/0574218963/841689.ts
+#EXTINF:-1 tvg-id="tsn5.ca" tvg-name="CA TSN 5" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN 5
+http://202.71.8.170:8080/live/andreawillis/0574218963/3992.ts
+#EXTINF:-1 tvg-id="tsn5blackout.ca" tvg-name="CA TSN PLUS" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN PLUS
+http://202.71.8.170:8080/live/andreawillis/0574218963/3989.ts
+#EXTINF:-1 tvg-id="tsn5blackout.ca" tvg-name="CA TSN5 Blackout" group-title="🇨🇦 CA - Sports",🇨🇦 CA TSN5 Blackout
+http://202.71.8.170:8080/live/andreawillis/0574218963/3990.ts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 1" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/271095.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 10" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 10
+http://202.71.8.170:8080/live/andreawillis/0574218963/271086.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 11" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 11
+http://202.71.8.170:8080/live/andreawillis/0574218963/271085.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 12" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 12
+http://202.71.8.170:8080/live/andreawillis/0574218963/271084.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 13" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 13
+http://202.71.8.170:8080/live/andreawillis/0574218963/271083.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 14" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 14
+http://202.71.8.170:8080/live/andreawillis/0574218963/271082.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 15" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 15
+http://202.71.8.170:8080/live/andreawillis/0574218963/271081.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 16" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 16
+http://202.71.8.170:8080/live/andreawillis/0574218963/271080.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 2" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/271094.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 3" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 3
+http://202.71.8.170:8080/live/andreawillis/0574218963/271093.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 4" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 4
+http://202.71.8.170:8080/live/andreawillis/0574218963/271092.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 5" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 5
+http://202.71.8.170:8080/live/andreawillis/0574218963/271091.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 6" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 6
+http://202.71.8.170:8080/live/andreawillis/0574218963/271090.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 7" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 7
+http://202.71.8.170:8080/live/andreawillis/0574218963/271089.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 8" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 8
+http://202.71.8.170:8080/live/andreawillis/0574218963/271088.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original 9" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original 9
+http://202.71.8.170:8080/live/andreawillis/0574218963/271087.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBOMax Original info" group-title="🇺🇸 US - HBOMax Original",🇺🇸 HBOMax Original info
+http://202.71.8.170:8080/live/andreawillis/0574218963/271096.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 1 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 1 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271076.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 10 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 10 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271067.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 11 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 11 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271066.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 12 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 12 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271065.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 13 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 13 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271064.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 14 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 14 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271063.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 15 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 15 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271062.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 16 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 16 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271061.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 17 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 17 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271060.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 18 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 18 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271059.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 19 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 19 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271058.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 2 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 2 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271075.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 3 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 3 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271074.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 4 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 4 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271073.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 5 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 5 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271072.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 6 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 6 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271071.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 7 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 7 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271070.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 8 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 8 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271069.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals 9 ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals 9 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271068.ts
+#EXTINF:-1 tvg-id="" tvg-name="hulu Originals info ᴴᴰ" group-title="🇺🇸 US - Hulu Originals",🇺🇸 hulu Originals info ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/271077.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 1" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/271178.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 10" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 10
+http://202.71.8.170:8080/live/andreawillis/0574218963/271169.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 11" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 11
+http://202.71.8.170:8080/live/andreawillis/0574218963/271168.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 12" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 12
+http://202.71.8.170:8080/live/andreawillis/0574218963/271167.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 13" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 13
+http://202.71.8.170:8080/live/andreawillis/0574218963/271166.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 2" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/271177.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 3" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 3
+http://202.71.8.170:8080/live/andreawillis/0574218963/271176.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 4" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 4
+http://202.71.8.170:8080/live/andreawillis/0574218963/271175.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 5" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 5
+http://202.71.8.170:8080/live/andreawillis/0574218963/271174.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 6" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 6
+http://202.71.8.170:8080/live/andreawillis/0574218963/271173.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 7" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 7
+http://202.71.8.170:8080/live/andreawillis/0574218963/271172.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 8" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 8
+http://202.71.8.170:8080/live/andreawillis/0574218963/271171.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere 9" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere 9
+http://202.71.8.170:8080/live/andreawillis/0574218963/271170.ts
+#EXTINF:-1 tvg-id="" tvg-name="Netflix Premiere info" group-title="🇺🇸 US - Netflix Premiere Originals",🇺🇸 Netflix Premiere info
+http://202.71.8.170:8080/live/andreawillis/0574218963/271179.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 1 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 1 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324406.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 10 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 10 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324397.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 2 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 2 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324405.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 3 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 3 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324404.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 4 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 4 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324403.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 5 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 5 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324402.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 6 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 6 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324401.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 7 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 7 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324400.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 8 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 8 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324399.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original 9 ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original 9 ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324398.ts
+#EXTINF:-1 tvg-id="" tvg-name="EN◈ Paramount+ Original info ᴴᴰ" group-title="🇺🇸 US - Paramount+ Original",🇺🇸 EN◈ Paramount+ Original info ᴴᴰ
+http://202.71.8.170:8080/live/andreawillis/0574218963/324407.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 1" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/271191.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 10" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 10
+http://202.71.8.170:8080/live/andreawillis/0574218963/271182.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 11" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 11
+http://202.71.8.170:8080/live/andreawillis/0574218963/271181.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 12" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 12
+http://202.71.8.170:8080/live/andreawillis/0574218963/271180.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 2" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/271190.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 3" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 3
+http://202.71.8.170:8080/live/andreawillis/0574218963/271189.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 4" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 4
+http://202.71.8.170:8080/live/andreawillis/0574218963/271188.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 5" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 5
+http://202.71.8.170:8080/live/andreawillis/0574218963/271187.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 6" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 6
+http://202.71.8.170:8080/live/andreawillis/0574218963/271186.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 7" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 7
+http://202.71.8.170:8080/live/andreawillis/0574218963/271185.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 8" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 8
+http://202.71.8.170:8080/live/andreawillis/0574218963/271184.ts
+#EXTINF:-1 tvg-id="" tvg-name="Peacock Original 9" group-title="🇺🇸 US - Peacock Series Originals",🇺🇸 Peacock Original 9
+http://202.71.8.170:8080/live/andreawillis/0574218963/271183.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 1" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 1
+http://202.71.8.170:8080/live/andreawillis/0574218963/271128.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 10" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 10
+http://202.71.8.170:8080/live/andreawillis/0574218963/271119.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 2" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 2
+http://202.71.8.170:8080/live/andreawillis/0574218963/271127.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 3" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 3
+http://202.71.8.170:8080/live/andreawillis/0574218963/271126.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 4" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 4
+http://202.71.8.170:8080/live/andreawillis/0574218963/271125.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 5" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 5
+http://202.71.8.170:8080/live/andreawillis/0574218963/271124.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 6" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 6
+http://202.71.8.170:8080/live/andreawillis/0574218963/271123.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 7" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 7
+http://202.71.8.170:8080/live/andreawillis/0574218963/271122.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 8" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 8
+http://202.71.8.170:8080/live/andreawillis/0574218963/271121.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie 9" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie 9
+http://202.71.8.170:8080/live/andreawillis/0574218963/271120.ts
+#EXTINF:-1 tvg-id="" tvg-name="PrimeVideo Serie info" group-title="🇺🇸 US - PrimeVideo Series",🇺🇸 PrimeVideo Serie info
+http://202.71.8.170:8080/live/andreawillis/0574218963/271129.ts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
