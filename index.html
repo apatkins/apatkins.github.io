@@ -12,7 +12,8 @@
 
 <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
 
-	<link rel="stylesheet" href="tonyatkins.css">
+<link rel="stylesheet" href="tonyatkins.css">
+
 </head>
 
 <body>
@@ -23,13 +24,15 @@
 
     <nav>
 
-       <a href="sports.html">Sports</a>
+       <a href="index.html">News</a>
 
-       <a href="news.html">News/Weather</a>
+	    <a href="sports.html">Sports</a>
+
+       <a href="movies.html">Movies</a>
 		
-		 <a href="movies.html">Movies</a>
+		 <a href="westerns.html">Westerns</a>
 		
-	    <a href="westerns.html">Westerns</a>
+	    
 		
     </nav>
     
@@ -85,9 +88,20 @@
 
 const channels = [
 
-{ name:"🇺🇸 ## Tonyatkins.dev ##", url: "http://ottcdn.site:80/live/XT0J1WX/7FK4B51/1281692.ts" },
+{ name:"🇺🇸 CW", url: "https://d1d726ny1vain2.cloudfront.net/playlist.m3u8?checkedby:iptvcat.net" },
  
-];
+{ name:"🇺🇸 Filmrise_Forensic", url:
+"https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8?checkedby:iptvcat.net" },
+
+{ name:"🇺🇸 Fox Business", url:
+"https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8?checkedby:iptvcat.net" },
+
+{ name:"🇺🇸 Free Action Network", url:
+"https://amg00346-amg00346c7-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00346-vizioinc-action-vizious/playlist.m3u8?checkedby:iptvcat.net" },
+
+ ];
+
+
 
 const sidebar = document.getElementById("sidebar");
 
@@ -97,9 +111,13 @@ const watermark = document.getElementById("watermark");
 
 const health = document.getElementById("health");
 
+
+
 let hls;
 
 let currentIndex = 0;
+
+
 
 /* Build channel list */
 
@@ -117,6 +135,8 @@ channels.forEach((ch,index)=>{
 
   div.appendChild(img);
 
+
+
   const name=document.createElement("div");
 
   name.className="channel-name";
@@ -125,13 +145,19 @@ channels.forEach((ch,index)=>{
 
   div.appendChild(name);
 
+
+
   div.onclick=()=>playChannel(index);
 
   sidebar.appendChild(div);
 
+
+
   captureThumbnail(ch.url,img);
 
 });
+
+
 
 /* Load channel */
 
@@ -177,6 +203,8 @@ function captureThumbnail(url,img){
 
 }
 
+
+
 function playChannel(index){
 
   currentIndex=index;
@@ -185,7 +213,11 @@ function playChannel(index){
 
   watermark.innerText=channel.name;
 
+
+
   if(hls) hls.destroy();
+
+
 
   if(Hls.isSupported()){
 
@@ -196,6 +228,8 @@ function playChannel(index){
     hls.attachMedia(video);
 
     hls.on(Hls.Events.MANIFEST_PARSED,()=>video.play());
+
+
 
     hls.on(Hls.Events.ERROR,(event,data)=>{
 
@@ -209,11 +243,15 @@ function playChannel(index){
 
     });
 
+
+
     health.style.background="green";
 
   }
 
 }
+
+
 
 /* Buffer meter */
 
@@ -229,6 +267,8 @@ setInterval(()=>{
 
 },1000);
 
+
+
 /* Silent refresh */
 
 setInterval(()=>{
@@ -240,6 +280,8 @@ setInterval(()=>{
     }
 
 },15000);
+
+
 
 /* Remote navigation */
 
@@ -263,6 +305,8 @@ document.addEventListener("keydown",function(e){
 
 });
 
+
+
 /* Hamburger */
 
 function toggleMenu(){
@@ -270,6 +314,8 @@ function toggleMenu(){
     sidebar.classList.toggle("active");
 
 }
+
+
 
 /* Auto hide controls */
 
@@ -285,9 +331,13 @@ video.addEventListener("mousemove",()=>{
 
 });
 
+
+
 loadChannel(0);
 
 </script>
+
+
 
 </body>
 
