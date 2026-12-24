@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Network</title>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+<link rel="stylesheet" href="tonyatkins.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">Network</div>
+
+    <nav>
+
+		 <a href="index.html">Home</a>
+		 
+       <a href="news.html">News/Weather</a>
+
+	    <a href="sports.html">Sports</a>
+
+       <a href="movies.html">Movies</a>
+		
+		 <a href="westerns.html">Westerns</a>
+		
+	    
+		
+    </nav>
+    
+	 <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+</header>
+
+<div class="container">
+
+    <div class="sidebar" id="sidebar"></div>
+
+    <div class="main">
+
+        <video id="video" controls></video>
+
+        <div class="watermark" id="watermark">Network</div>
+
+        <div class="health" id="health"></div>
+
+        <div class="stats" id="stats">
+
+            Bitrate: <span id="bitrate">0</span> kbps<br>
+
+            Buffer: <span id="buffer">0</span>s
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    tonyatkins1@gmail.com | tonyatkins.dev
+
+</footer>
+
+<script>
+
+    const menuIcon = document.getElementById('menu-icon');
+
+    const navLinks = document.getElementById('nav-links');
+
+    menuIcon.addEventListener('click', () => {
+
+      navLinks.classList.toggle('active');
+
+    });
+
+  </script>
+
+<script>
+
+const channels = [
+
+{ name:"🇺🇸 Bounce XL", url:"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8" },
+
+{ name:"🇺🇸 CW", url: "https://d1d726ny1vain2.cloudfront.net/playlist.m3u8?checkedby:iptvcat.net" },
+ 
+{ name:"🇺🇸 Free Comedy Network", url:
+"https://amg00346-amg00346c7-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00346-vizioinc-action-vizious/playlist.m3u8?checkedby:iptvcat.net" },
+
+{ name:"ION", url:"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ion-tablo/playlist.m3u8" },
+
+{ name:"ION-Mystery", url:"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8" },
+
+{ name:"ION-Plus", url:"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8" },
+
+{ name:"TBS East", url:"https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8" },
+
+{ name:"TNT", url:"https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8" },
+
+{ name:"True_Crime_Now", url:"https://amg00376-magellan-amg00376c12-samsung-au-1725.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowaunzin-samsungau/playlist.m3u8" },
+
+{ name:"truTV", url:"https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8" },
+
+
+
+ ];
+
+
+
+const sidebar = document.getElementById("sidebar");
+
+const video = document.getElementById("video");
+
+const watermark = document.getElementById("watermark");
+
+const health = document.getElementById("health");
+
+
+
+let hls;
+
+let currentIndex = 0;
+
+
+
+/* Build channel list */
+
+channels.forEach((ch,index)=>{
+
+    const div=document.createElement("div");
+
+    div.className="channel";
+
+    div.tabIndex=0;
+
+    const img=document.createElement("img");
+
+  img.src="https://via.placeholder.com/300x170?text=Loading...";
+
+  div.appendChild(img);
+
+
+
+  const name=document.createElement("div");
+
+  name.className="channel-name";
+
+  name.innerText=ch.name;
+
+  div.appendChild(name);
+
+
+
+  div.onclick=()=>playChannel(index);
+
+  sidebar.appendChild(div);
+
+
+
+  captureThumbnail(ch.url,img);
+
+});
+
+
+
+/* Load channel */
+
+function captureThumbnail(url,img){
+
+  const tempVideo=document.createElement("video");
+
+  tempVideo.crossOrigin="anonymous";
+
+  if(Hls.isSupported()){
+
+    const tempHls=new Hls();
+
+    tempHls.loadSource(url);
+
+    tempHls.attachMedia(tempVideo);
+
+    tempHls.on(Hls.Events.MANIFEST_PARSED,()=>{
+
+      tempVideo.play();
+
+      setTimeout(()=>{
+
+        const canvas=document.createElement("canvas");
+
+        canvas.width=300;
+
+        canvas.height=170;
+
+        const ctx=canvas.getContext("2d");
+
+        ctx.drawImage(tempVideo,0,0,300,170);
+
+        img.src=canvas.toDataURL();
+
+        tempHls.destroy();
+
+      },3000);
+
+    });
+
+  }
+
+}
+
+
+
+function playChannel(index){
+
+  currentIndex=index;
+
+  const channel=channels[index];
+
+  watermark.innerText=channel.name;
+
+
+
+  if(hls) hls.destroy();
+
+
+
+  if(Hls.isSupported()){
+
+    hls=new Hls({enableWorker:true, lowLatencyMode:true});
+
+    hls.loadSource(channel.url);
+
+    hls.attachMedia(video);
+
+    hls.on(Hls.Events.MANIFEST_PARSED,()=>video.play());
+
+
+
+    hls.on(Hls.Events.ERROR,(event,data)=>{
+
+      health.style.background="red";
+
+      if(data.fatal){
+
+        setTimeout(()=>playChannel(currentIndex),3000);
+
+      }
+
+    });
+
+
+
+    health.style.background="green";
+
+  }
+
+}
+
+
+
+/* Buffer meter */
+
+setInterval(()=>{
+
+    if(video.buffered.length){
+
+        const buffer=video.buffered.end(0)-video.currentTime;
+
+        document.getElementById("buffer").innerText=buffer.toFixed(1);
+
+    }
+
+},1000);
+
+
+
+/* Silent refresh */
+
+setInterval(()=>{
+
+    if(video.readyState===0){
+
+        loadChannel(currentIndex);
+
+    }
+
+},15000);
+
+
+
+/* Remote navigation */
+
+document.addEventListener("keydown",function(e){
+
+    if(e.key==="ArrowDown"){
+
+        currentIndex=(currentIndex+1)%channels.length;
+
+        loadChannel(currentIndex);
+
+    }
+
+    if(e.key==="ArrowUp"){
+
+        currentIndex=(currentIndex-1+channels.length)%channels.length;
+
+        loadChannel(currentIndex);
+
+    }
+
+});
+
+
+
+/* Hamburger */
+
+function toggleMenu(){
+
+    sidebar.classList.toggle("active");
+
+}
+
+
+
+/* Auto hide controls */
+
+let hideTimeout;
+
+video.addEventListener("mousemove",()=>{
+
+    video.controls=true;
+
+    clearTimeout(hideTimeout);
+
+    hideTimeout=setTimeout(()=>video.controls=false,3000);
+
+});
+
+
+
+loadChannel(0);
+
+</script>
+
+
+
+</body>
+
+</html>
